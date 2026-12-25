@@ -8,11 +8,10 @@ Public GitHub profile repository (`JhinxDev/JhinxDev`). It introduces Yassine Ba
 
 ## Guardrails
 
-- Keep `README.md` between about 350 and 700 words and readable on a phone.
-- Feature at most four projects: Omakase Plus, Cadence, Vespera, and Sona. Everything else gets one line under "Also building".
+- Keep `README.md` short, about 150 to 220 words (owner decision, December 25, 2026): the Omakase Plus banner, one intro paragraph, "Featured work" with one line per project, and one row of links.
+- The banner is the only picture. Do not add screenshots, or sections about workflow, homelab, or recent changes. Those belong on `jhinx.dev`.
 - Link only to repositories that are public. Describe private builds without a link or an address.
-- Never type version numbers. Rotate "Recently" from each project's changelog and keep three to six lines.
+- Never type version numbers.
 - State only what a changelog, a README, or a live page confirms, and keep the claims the same as on `jhinx.dev`.
 - Never include private LAN addresses, internal host details, local workstation paths, or retired demos.
 - Keep punctuation natural, without long dashes or double hyphens in prose.
-- Pictures in `assets/` are 1200 by 750 pixels with rounded corners and come from images that are already public on `jhinx.dev`.
